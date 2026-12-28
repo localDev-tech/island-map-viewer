@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Island map tile viewer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10252b;color:#e8efe8;font:16px system-ui}main{max-width:1200px;margin:auto;padding:20px}h1{margin:0 0 8px}p{color:#b5c9c7}section{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:14px 0}button,select{background:#24444c;color:white;border:1px solid #54727a;border-radius:7px;padding:8px}canvas{width:100%;height:min(65vh,700px);display:block;background:#182f36;touch-action:none;border:1px solid #54727a;border-radius:10px;cursor:grab}label{display:flex;gap:5px;align-items:center}#status{font-size:14px}
+</style>
+<main><h1>Island map viewer</h1><p>Explore a sample map with artwork and aligned gameplay layers. Drag to pan, use the wheel or zoom buttons to zoom, and toggle tile boundaries to inspect alignment.</p>
+<section aria-label="Map controls"><button id="fit">Fit map</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="zoom-in" aria-label="Zoom in">+</button><label><input type="checkbox" id="grid"> Tile boundaries</label>
+<label><input type="checkbox" id="streets"> Streets</label><label><input type="checkbox" id="water"> Water</label>
+<label><input type="checkbox" id="buildings"> Buildings</label></section>
+<canvas id="view" tabindex="0" aria-label="Map tile viewer. Use arrow keys to pan and plus or minus to zoom."></canvas><p id="status" role="status">Loading manifest…</p>
+<p>This is an original procedural sample. Streets, water and buildings are reviewed example masks. The viewer demonstrates tile alignment and does not establish integration with E2 World.</p></main>
+<script src="viewer.js"></script></html>
