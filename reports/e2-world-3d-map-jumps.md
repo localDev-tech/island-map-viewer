@@ -25,6 +25,13 @@ Suggestion: align label anchors with the map's coordinate mapping, or make named
 - The map opened at a 390 × 844 emulated viewport. Its labels were small at that size.
 - Some map jumps matched the visible label, including Crystal Lake, Pine Forest and Starvard University.
 
+## Screenshots
+
+- [Tawny Square on the map](assets/e2-world-3d/e2-world3d-map-before-tawny.jpg)
+- [Main Street jump result](assets/e2-world-3d/e2-world3d-tawny-result.jpg)
+- [Map at 1036 × 850](assets/e2-world-3d/e2-world3d-map-crystal-lake.jpg)
+- [Château jump result](assets/e2-world-3d/e2-world3d-chateau-map-jump.jpg)
+
 ## Verification limits
 
 Screenshots were captured during the local test. No game source, server state, or real payout was verified.
